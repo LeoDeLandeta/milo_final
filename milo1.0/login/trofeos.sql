@@ -1,0 +1,9 @@
+USE login_register_db;
+
+CREATE TABLE IF NOT EXISTS trofeos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  usuario VARCHAR(100) NOT NULL,
+  id_trofeo VARCHAR(50) NOT NULL,
+  fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY (usuario, id_trofeo)
+);
